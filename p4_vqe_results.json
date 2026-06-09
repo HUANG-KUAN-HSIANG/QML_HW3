@@ -1,0 +1,115 @@
+{
+  "seed": 8103056,
+  "optimizer": "COBYLA",
+  "maxiter": 500,
+  "tol": 1e-08,
+  "init_spread": 0.1,
+  "rhobeg": 0.5,
+  "e_nuc": 0.7137539936876182,
+  "vqe_results": {
+    "UCCSD+JW": {
+      "label": "UCCSD+JW",
+      "E_opt": -1.8510241683485205,
+      "params_opt": [
+        -2.8050155359139812e-08,
+        7.712823052359845e-09,
+        -0.11306814619756718
+      ],
+      "n_params": 3,
+      "n_evals": 95,
+      "time_s": 2.0785019397735596,
+      "converged": true,
+      "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+      "E_exact": -1.8510241683485205,
+      "abs_error": 0.0,
+      "E_opt_total": -1.1372701746609022,
+      "E_exact_total": -1.1372701746609022
+    },
+    "UCCSD+parity": {
+      "label": "UCCSD+parity",
+      "E_opt": -1.8510241683485198,
+      "params_opt": [
+        2.73171505155045e-09,
+        3.918318339731136e-08,
+        -0.11306812834980383
+      ],
+      "n_params": 3,
+      "n_evals": 88,
+      "time_s": 1.1287283897399902,
+      "converged": true,
+      "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+      "E_exact": -1.8510241683485202,
+      "abs_error": 4.440892098500626e-16,
+      "E_opt_total": -1.1372701746609017,
+      "E_exact_total": -1.1372701746609022
+    },
+    "RealAmp+JW": {
+      "label": "RealAmp+JW",
+      "E_opt": -1.8509106191189544,
+      "params_opt": [
+        0.2283195522220372,
+        0.002154262935459416,
+        0.0008762833034354744,
+        -0.07804645213213234,
+        0.0006658201651421105,
+        3.1443638956381537,
+        -3.137304352226731,
+        0.07625493455267511
+      ],
+      "n_params": 8,
+      "n_evals": 500,
+      "time_s": 2.236569404602051,
+      "converged": false,
+      "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+      "E_exact": -1.8510241683485205,
+      "abs_error": 0.00011354922956607894,
+      "E_opt_total": -1.137156625431336,
+      "E_exact_total": -1.1372701746609022
+    },
+    "RealAmp+parity": {
+      "label": "RealAmp+parity",
+      "E_opt": -1.8510241683485187,
+      "params_opt": [
+        1.897489930163116,
+        1.809800347358016,
+        -1.9063555640369594,
+        -1.6488316964980971
+      ],
+      "n_params": 4,
+      "n_evals": 120,
+      "time_s": 0.3581235408782959,
+      "converged": true,
+      "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+      "E_exact": -1.8510241683485202,
+      "abs_error": 1.5543122344752192e-15,
+      "E_opt_total": -1.1372701746609004,
+      "E_exact_total": -1.1372701746609022
+    }
+  },
+  "shot_results": [
+    {
+      "setting": "ideal",
+      "shots": 10,
+      "E": -1.794180619130659,
+      "std": 0.07943677574453122
+    },
+    {
+      "setting": "noisy_FakeBrisbane",
+      "shots": 10,
+      "E": -1.6410817814485261,
+      "std": 0.16184846185915183
+    },
+    {
+      "setting": "ideal",
+      "shots": 10000,
+      "E": -1.8497873765758124,
+      "std": 0.0030657828075831006
+    },
+    {
+      "setting": "noisy_FakeBrisbane",
+      "shots": 10000,
+      "E": -1.7662564737706312,
+      "std": 0.004586593901934492
+    }
+  ]
+}
